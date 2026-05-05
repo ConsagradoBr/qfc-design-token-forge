@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QFC Design Token Forge</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <aside>
+      <p class="eyebrow">designer@qfc</p>
+      <h1>Design Token Forge</h1>
+      <label>Cor base<input type="color" id="base" value="#d99a3d"></label>
+      <label>Raio<input type="range" id="radius" min="0" max="24" value="8"></label>
+      <label>Densidade<input type="range" id="density" min="8" max="28" value="16"></label>
+      <button id="copy">Copiar CSS tokens</button>
+    </aside>
+    <section class="preview">
+      <nav><strong>Produto Demo</strong><button>Salvar</button></nav>
+      <div class="hero">
+        <span>Sistema visual</span>
+        <h2>Uma interface muda quando os tokens estão certos.</h2>
+        <p>Brinque com cor, raio e densidade para gerar um mini design system.</p>
+      </div>
+      <div class="cards"><article>Card A</article><article>Card B</article><article>Card C</article></div>
+      <pre id="tokens"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
